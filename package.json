@@ -38,5 +38,5 @@
     "eslint-plugin-tailwindcss": "4.4.0",
     "globals": "17.15.0"
   },
-  "packageManager": "pnpm@12.27.0"
+  "packageManager": "pnpm@12.28.0"
 }
