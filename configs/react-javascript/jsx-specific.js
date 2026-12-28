@@ -44,7 +44,10 @@ Object.keys({ ...configJavascript.rules }).forEach(ruleFull => {
       "jsx-function-call-newline",
       "jsx-quotes",
       "jsx-self-closing-comp",
+      "jsx-shorthand-boolean",
+      "jsx-shorthand-fragment",
     ].includes(rule)
+  // @ts-ignore
   ) rules[`react/${rule}`] = ["off"];
 });
 
