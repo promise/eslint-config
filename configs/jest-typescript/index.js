@@ -1,10 +1,19 @@
 import configJestJavascript from "../jest-javascript/index.js";
 import configTypescript from "../typescript/index.js";
 
+// eslint-disable-next-line no-unused-vars
+const { projectService: _, ...parserOptions } = configTypescript.languageOptions.parserOptions;
+
 // @ts-check
 /** @type{ import("eslint").Linter.Config } */
 export default {
-  languageOptions: configTypescript.languageOptions,
+  languageOptions: {
+    ...configTypescript.languageOptions,
+    parserOptions: {
+      ...parserOptions,
+      project: "./tsconfig.test.json",
+    },
+  },
   files: ["**/*.test.ts"],
 
   plugins: {
